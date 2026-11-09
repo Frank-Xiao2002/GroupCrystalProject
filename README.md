@@ -1,7 +1,7 @@
 # Group Crystal Project
 
 ## Members
-- [Crystal Lu]()
+- [Crystal Lu](https://github.com/cryslu)
 - [Frank Xiao](https://github.com/Frank-Xiao2002)
 - [Nii Armah](https://github.com/Martey18)
 
