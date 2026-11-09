@@ -33,5 +33,4 @@ Feature Engineering Updates: Construct rolling window aggregations (roll_mean_24
 Evaluation & Visualizations: Compute MAPE and block-bootstrapped error confidence intervals on test residuals, and plot the two-week actual vs. predicted MW load curve.
 
 ## Code
-[A link to the notebook or repository that produced the result.]
-
+[GroupCrystal project](https://github.com/Frank-Xiao2002/GroupCrystalProject) 
