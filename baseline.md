@@ -4,7 +4,7 @@
 Group Crystal: Crystal, Frank, Nii
 
 ## Changes since the proposal
-Replaced t-1 and t-2 lagged features with t-25 and t-48 alongside t-24 and t-168 to get day-ahead forecasts and make persistence easier to beat. Added cyclical temporal indicators  for the month to capture annual seasonal load variations alongside the daily and weekly patterns.
+Replaced t-1 and t-2 lagged features with t-25 and t-48 alongside t-24 and t-168 to get day-ahead forecasts and make persistence easier to beat. Added cyclical temporal indicators for the month to capture annual seasonal load variations alongside the daily and weekly patterns.
 
 ## Data
 Dataset: PJM Hourly Energy Consumption
@@ -17,11 +17,11 @@ Dropped rows: Dropped 168 rows to remove any rows that created NaN values from t
 The split strategy was a Chronological time series split without shuffling. For the train/test split, used an 80/20 split with Training set size= 26182 and Test set size= 6546. No seed has been set yet since this is deterministic and time-ordered.
 
 ## Baseline
-Ridge Regression using `sklearn.linear_model.Ridge` with StandardScaler feature normalization. Grid tuned over 100 logarithmically spaced regularization parameters across α in [10^{-3}, 10^3]. 5-fold cross validation on the training set. Chosen α=1.51991.
+Ridge Regression using `sklearn.linear_model.Ridge` with StandardScaler feature normalization. Grid tuned over 100 logarithmically spaced regularization parameters across α in [10^(-3), 10^3]. 5-fold cross validation on the training set. Chosen α=1.51991.
 
 ## Result
 Overall Test Score: Test RMSE: 2,343.83 MW; Test MAE: 1,714.40 MW; Test R^2: 0.8529
-Seasonal Error Breakdown (RMSE):Winter: 1,807.02 MW; Spring: 1,950.74 MW; Fall: 2,150.08 MW; Summer: 3,138.58 MW
+Seasonal Error Breakdown (RMSE): Winter: 1,807.02 MW; Spring: 1,950.74 MW; Fall: 2,150.08 MW; Summer: 3,138.58 MW
 The errors were evaluated directly on the held-out 20% chronological test set. The seasonal standard error breakdown highlights a severe increase in variance and error magnitude during summer peak demand.
 
 ## Issues found
