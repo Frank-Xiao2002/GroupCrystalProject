@@ -15,5 +15,5 @@ This is the group project for UPenn Fall2026 ESE5420.
     ```bash
     pip install -r requirements.txt
     ```
-3. Run the Jupyter Notebook `note1.ipynb` to execute the code and visualize the results.
+3. Run the Jupyter Notebook `Analysis_complete.ipynb` to execute the code and visualize the results.
 
